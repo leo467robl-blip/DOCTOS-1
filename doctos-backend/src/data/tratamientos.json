@@ -1,0 +1,22 @@
+[
+  {
+    "enfermedad": "Gripe",
+    "tratamiento": ["reposo", "hidratación", "paracetamol"]
+  },
+  {
+    "enfermedad": "COVID-19",
+    "tratamiento": ["aislamiento", "hidratación", "control de fiebre"]
+  },
+  {
+    "enfermedad": "Migraña",
+    "tratamiento": ["analgésicos", "reposo en ambiente oscuro"]
+  },
+  {
+    "enfermedad": "Infección Respiratoria Aguda",
+    "tratamiento": ["hidratación", "control de fiebre", "reposo"]
+  },
+  {
+    "enfermedad": "Infección urinaria",
+    "tratamiento": ["hidratación", "consulta médica", "antibióticos (según médico)"]
+  }
+]

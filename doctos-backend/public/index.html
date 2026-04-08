@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Doctos - Diagnóstico</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+      padding: 20px;
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 5px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    button {
+      background: #22c55e;
+      color: black;
+      cursor: pointer;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 15px;
+      margin-top: 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🧠 Doctos - Diagnóstico Clínico</h1>
+
+  <input id="sintomas" placeholder="Ej: fiebre, dolor de cabeza">
+  <button onclick="diagnosticar()">Diagnosticar</button>
+
+  <canvas id="chart" height="100"></canvas>
+
+  <div id="resultados"></div>
+
+<script>
+let chart;
+
+async function diagnosticar() {
+  const input = document.getElementById("sintomas").value;
+
+  const sintomas = input.split(",").map(s => s.trim());
+
+  const res = await fetch("http://localhost:3000/api/diagnostico", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ sintomas })
+  });
+
+  const data = await res.json();
+
+  mostrarResultados(data);
+  renderChart(data);
+}
+
+function mostrarResultados(data) {
+  const div = document.getElementById("resultados");
+  div.innerHTML = "";
+
+  data.forEach(d => {
+    let precisionHTML = "";
+    
+    if (d.precision_molecular) {
+      const pm = d.precision_molecular;
+      precisionHTML = `
+        <div style="margin-top: 15px; padding: 10px; border: 1px solid #22c55e; border-radius: 8px; background: #064e3b;">
+          <h4 style="color: #4ade80;">🧪 MEDICINA DE PRECISIÓN</h4>
+          <p><b>Proteína Diana:</b> ${pm.proteina_afectada} (${pm.simbolo})</p>
+          <div style="font-family: monospace; font-size: 0.8rem; background: #022c22; padding: 5px; overflow-x: auto; margin-bottom: 10px;">
+            <b>Secuencia:</b> ${pm.secuencia.substring(0, 30)}...
+          </div>
+          <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+            <thead>
+              <tr style="border-bottom: 1px solid #4ade80;">
+                <th style="text-align: left; padding: 5px;">Fármaco</th>
+                <th style="text-align: left; padding: 5px;">Mecanismo</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${pm.farmacos_sugeridos.map(f => `
+                <tr>
+                  <td style="padding: 5px;">${f.nombre}</td>
+                  <td style="padding: 5px;">${f.mecanismo}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    div.innerHTML += `
+      <div class="card">
+        <h3>${d.enfermedad} (${d.probabilidad}%)</h3>
+        <p>${d.explicacion}</p>
+        <p><b>Faltantes:</b> ${d.faltantes.join(", ")}</p>
+        ${precisionHTML}
+      </div>
+    `;
+  });
+}
+
+function renderChart(data) {
+  const ctx = document.getElementById("chart");
+
+  if (chart) {
+    chart.destroy(); // 🔥 SOLUCIÓN BUG CHART
+  }
+
+  chart = new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels: data.map(d => d.enfermedad),
+      datasets: [{
+        label: "Probabilidad %",
+        data: data.map(d => d.probabilidad)
+      }]
+    }
+  });
+}
+</script>
+
+</body>
+</html>

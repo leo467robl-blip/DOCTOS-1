@@ -1,0 +1,302 @@
+[
+    {
+        "nombre": "Oseltamivir",
+        "clase": "Antiviral",
+        "target_proteico": "Neuraminidasa (NA)",
+        "mecanismo": "Inhibidor de la neuraminidasa"
+    },
+    {
+        "nombre": "Zanamivir",
+        "clase": "Antiviral",
+        "target_proteico": "Neuraminidasa (NA)",
+        "mecanismo": "Bloqueo de liberación viral"
+    },
+    {
+        "nombre": "Eteplirsen",
+        "clase": "Oligonucleótido antisentido",
+        "target_proteico": "Péptido Distrofina",
+        "mecanismo": "Salto del exón 51 en el gen DMD"
+    },
+    {
+        "nombre": "Golodirsen",
+        "clase": "Oligonucleótido antisentido",
+        "target_proteico": "Péptido Distrofina",
+        "mecanismo": "Salto del exón 53 en el gen DMD"
+    },
+    {
+        "nombre": "Erenumab",
+        "clase": "Anticuerpo Monoclonal",
+        "target_proteico": "CGRP (Péptido relacionado con el gen de la calcitonina)",
+        "mecanismo": "Antagonista del receptor CGRP"
+    },
+    {
+        "nombre": "Rimegepant",
+        "clase": "Gepante",
+        "target_proteico": "CGRP (Péptido relacionado con el gen de la calcitonina)",
+        "mecanismo": "Bloqueo de señalización del dolor"
+    },
+    {
+        "nombre": "Casirivimab",
+        "clase": "Anticuerpo Monoclonal",
+        "target_proteico": "Proteína Spike (S)",
+        "mecanismo": "Neutralización de entrada viral"
+    },
+    {
+        "nombre": "Paxlovid",
+        "clase": "Antiviral",
+        "target_proteico": "Proteína Spike (S)",
+        "mecanismo": "Inhibición de proteasa viral (indirecto)"
+    },
+    {
+        "nombre": "Nitroglicerina",
+        "clase": "Vasodilatador",
+        "target_proteico": "Troponina I (Cadíaca)",
+        "mecanismo": "Relajación del músculo liso (indirecto)"
+    },
+    {
+        "nombre": "Aspirina",
+        "clase": "Antiagregante",
+        "target_proteico": "Troponina I (Cadíaca)",
+        "mecanismo": "Inhibición de COX-1"
+    },
+    {
+        "nombre": "Amoxicilina",
+        "clase": "Antibiótico",
+        "target_proteico": "VacA (Citotoxina vacuolizante)",
+        "mecanismo": "Inhibición de pared celular bacteriana"
+    },
+    {
+        "nombre": "Omeprazol",
+        "clase": "IBP",
+        "target_proteico": "VacA (Citotoxina vacuolizante)",
+        "mecanismo": "Inhibición de bomba de protones"
+    },
+    {
+        "nombre": "Nitrofurantoína",
+        "clase": "Antiséptico urinario",
+        "target_proteico": "FimH (Adhesina de fimbrias tipo 1)",
+        "mecanismo": "Daño al ADN bacteriano"
+    },
+    {
+        "nombre": "Metformina",
+        "clase": "Biguanida",
+        "target_proteico": "Insulina",
+        "mecanismo": "Aumento de sensibilidad a la insulina"
+    },
+    {
+        "nombre": "Lecanemab",
+        "clase": "Anticuerpo Monoclonal",
+        "target_proteico": "Amiloide Beta (A-beta 42)",
+        "mecanismo": "Remoción de placas amiloides"
+    },
+    {
+        "nombre": "Cisplatino",
+        "clase": "Agente Alquilante",
+        "target_proteico": "Proteína p53",
+        "mecanismo": "Daño genotóxico para inducir apoptosis"
+    },
+    {
+        "nombre": "Atorvastatina",
+        "clase": "Estatina",
+        "target_proteico": "Apolipoproteína E",
+        "mecanismo": "Inhibición de HMG-CoA reductasa"
+    },
+    {
+        "nombre": "Levotiroxina",
+        "clase": "Hormonal",
+        "target_proteico": "Tireoperoxidasa",
+        "mecanismo": "Reemplazo de hormona tiroidea"
+    },
+    {
+        "nombre": "Liraglutida",
+        "clase": "Agonista GLP-1",
+        "target_proteico": "Leptina",
+        "mecanismo": "Mimetismo de incretinas para control de peso"
+    },
+    {
+        "nombre": "Dapagliflozina",
+        "clase": "Inhibidor SGLT2",
+        "target_proteico": "Glucagón",
+        "mecanismo": "Inducción de glucosuria renal"
+    },
+    {
+        "nombre": "Emicizumab",
+        "clase": "Anticuerpo Biespecífico",
+        "target_proteico": "Fator VIII",
+        "mecanismo": "Mimetismo de cofactor de coagulación"
+    },
+    {
+        "nombre": "Ivacaftor",
+        "clase": "Potenciador CFTR",
+        "target_proteico": "Canal de Cloro CFTR",
+        "mecanismo": "Apertura del canal de cloro"
+    },
+    {
+        "nombre": "Nusinersen",
+        "clase": "Oligonucleótido antisentido",
+        "target_proteico": "SMN1",
+        "mecanismo": "Aumento de niveles de proteína SMN"
+    },
+    {
+        "nombre": "Idursulfasa",
+        "clase": "Enzimática",
+        "target_proteico": "Glicina N-Acetiltransferasa",
+        "mecanismo": "Reemplazo de enzima lisosomal"
+    },
+    {
+        "nombre": "Imatinib",
+        "clase": "Inhibidor TKI",
+        "target_proteico": "BCR-ABL",
+        "mecanismo": "Inhibición de la tirosina quinasa oncogénica"
+    },
+    {
+        "nombre": "Trastuzumab",
+        "clase": "Anticuerpo Monoclonal",
+        "target_proteico": "Receptor de Estrógeno (Alfa)",
+        "mecanismo": "Antagonista del receptor HER2/neu"
+    },
+    {
+        "nombre": "Warfarina",
+        "clase": "Anticoagulante",
+        "target_proteico": "Fator VIII",
+        "mecanismo": "Antagonista de Vitamina K"
+    },
+    {
+        "nombre": "Clopidogrel",
+        "clase": "Antiagregante",
+        "target_proteico": "Troponina I (Cadíaca)",
+        "mecanismo": "Bloqueo de receptor P2Y12"
+    },
+    {
+        "nombre": "Ciprofloxacino",
+        "clase": "Quinolona",
+        "target_proteico": "FimH (Adhesina de fimbrias tipo 1)",
+        "mecanismo": "Inhibición de ADN girasa"
+    },
+    {
+        "nombre": "Sitagliptina",
+        "clase": "Inhibidor DPP-4",
+        "target_proteico": "Insulina",
+        "mecanismo": "Aumento de niveles de GLP-1"
+    },
+    {
+        "nombre": "Donepezilo",
+        "clase": "Anticolinesterásico",
+        "target_proteico": "Amiloide Beta (A-beta 42)",
+        "mecanismo": "Inhibición de la degradación de acetilcolina"
+    },
+    {
+        "nombre": "Doxorrubicina",
+        "clase": "Antraciclina",
+        "target_proteico": "Proteína p53",
+        "mecanismo": "Intercalación de ADN"
+    },
+    {
+        "nombre": "Claritromicina",
+        "clase": "Macrólido",
+        "target_proteico": "VacA (Citotoxina vacuolizante)",
+        "mecanismo": "Inhibición de síntesis proteica bacteriana"
+    },
+    {
+        "nombre": "Enalapril",
+        "clase": "IECA",
+        "target_proteico": "Troponina I (Cadíaca)",
+        "mecanismo": "Inhibición de la enzima convertidora de angiotensina"
+    },
+    {
+        "nombre": "Losartán",
+        "clase": "ARA II",
+        "target_proteico": "Troponina I (Cadíaca)",
+        "mecanismo": "Bloqueo del receptor de Angiotensina II"
+    },
+    {
+        "nombre": "Propranolol",
+        "clase": "Betabloqueante",
+        "target_proteico": "Troponina I (Cadíaca)",
+        "mecanismo": "Antagonista beta-adrenérgico"
+    },
+    {
+        "nombre": "Amlodipino",
+        "clase": "Antagonista de calcio",
+        "target_proteico": "Troponina I (Cadíaca)",
+        "mecanismo": "Bloqueo de canales de calcio tipo L"
+    },
+    {
+        "nombre": "Digoxina",
+        "clase": "Glucósido cardíaco",
+        "target_proteico": "Troponina I (Cadíaca)",
+        "mecanismo": "Inhibición de bomba Na+/K+ ATPasa"
+    },
+    {
+        "nombre": "Prednisona",
+        "clase": "Corticosteroide",
+        "target_proteico": "Hemoglobina (Alfa-1)",
+        "mecanismo": "Modulación de transcripción génica"
+    },
+    {
+        "nombre": "Dexametasona",
+        "clase": "Corticosteroide",
+        "target_proteico": "Hemoglobina (Alfa-1)",
+        "mecanismo": "Potente acción antiinflamatoria"
+    },
+    {
+        "nombre": "Metotrexato",
+        "clase": "Antimetabolito",
+        "target_proteico": "Proteína p53",
+        "mecanismo": "Antagonista de folato"
+    },
+    {
+        "nombre": "Azatioprina",
+        "clase": "Inmunosupresor",
+        "target_proteico": "Proteína p53",
+        "mecanismo": "Inhibición de purinas"
+    },
+    {
+        "nombre": "Ciclofosfamida",
+        "clase": "Agente Alquilante",
+        "target_proteico": "Proteína p53",
+        "mecanismo": "Entrecruzamiento de ADN"
+    },
+    {
+        "nombre": "Salbutamol",
+        "clase": "Beta-2 agonista",
+        "target_proteico": "Hemoglobina (Alfa-1)",
+        "mecanismo": "Broncodilatación rápida"
+    },
+    {
+        "nombre": "Simvastatina",
+        "clase": "Estatina",
+        "target_proteico": "Apolipoproteína E",
+        "mecanismo": "Reducción de síntesis de colesterol LDL"
+    },
+    {
+        "nombre": "Gemfibrozilo",
+        "clase": "Fibrato",
+        "target_proteico": "Apolipoproteína E",
+        "mecanismo": "Activación de PPAR-alfa"
+    },
+    {
+        "nombre": "Fenofibrato",
+        "clase": "Fibrato",
+        "target_proteico": "Apolipoproteína E",
+        "mecanismo": "Reducción de triglicéridos"
+    },
+    {
+        "nombre": "Ezetimiba",
+        "clase": "Inhibidor de absorción",
+        "target_proteico": "Apolipoproteína E",
+        "mecanismo": "Inhibición de transportador NPC1L1"
+    },
+    {
+        "nombre": "Alopurinol",
+        "clase": "Inhibidor XO",
+        "target_proteico": "Hemoglobina (Alfa-1)",
+        "mecanismo": "Inhibición de xantina oxidasa"
+    },
+    {
+        "nombre": "Colquicina",
+        "clase": "Antigotoso",
+        "target_proteico": "Hemoglobina (Alfa-1)",
+        "mecanismo": "Inhibición de la polimerización de tubulina"
+    }
+]

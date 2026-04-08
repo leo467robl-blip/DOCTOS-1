@@ -1,0 +1,27 @@
+[
+  {
+    "id": "Gripe",
+    "texto": "La gripe es una infección viral aguda caracterizada por fiebre, dolor de cabeza, fatiga y tos. El tratamiento incluye reposo, hidratación y control sintomático.",
+    "fuente": "Guía Clínica General"
+  },
+  {
+    "id": "COVID-19",
+    "texto": "COVID-19 es una enfermedad respiratoria causada por SARS-CoV-2. Puede incluir fiebre, tos, fatiga y pérdida de olfato. Se recomienda aislamiento y control de síntomas.",
+    "fuente": "OMS"
+  },
+  {
+    "id": "Migraña",
+    "texto": "La migraña es un trastorno neurológico que produce dolor de cabeza intenso, náuseas y sensibilidad a la luz. Se maneja con analgésicos y control de estímulos.",
+    "fuente": "Manual Neurológico"
+  },
+  {
+    "id": "Infección Respiratoria Aguda",
+    "texto": "Las infecciones respiratorias agudas incluyen procesos virales o bacterianos del tracto respiratorio. Se presentan con fiebre, tos y congestión nasal. El manejo es sintomático y vigilancia clínica.",
+    "fuente": "Guía Clínica Respiratoria"
+  },
+  {
+    "id": "Infección urinaria",
+    "texto": "La infección urinaria es una infección bacteriana del tracto urinario que causa dolor al orinar, urgencia urinaria y en algunos casos fiebre. Se trata con antibióticos según indicación médica.",
+    "fuente": "Manual Clínico Urológico"
+  }
+]

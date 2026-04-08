@@ -1,0 +1,22 @@
+[
+  {
+    "enfermedad": "Infarto Agudo de Miocardio",
+    "tipo": "critico",
+    "mensaje": "Dolor torácico + disnea puede indicar infarto. Atención inmediata."
+  },
+  {
+    "enfermedad": "COVID-19",
+    "tipo": "moderado",
+    "mensaje": "Vigilar dificultad respiratoria y saturación de oxígeno."
+  },
+  {
+    "enfermedad": "Infección Respiratoria Aguda",
+    "tipo": "moderado",
+    "mensaje": "Controlar fiebre persistente y dificultad respiratoria."
+  },
+  {
+    "enfermedad": "Infección urinaria",
+    "tipo": "moderado",
+    "mensaje": "Si hay fiebre alta o dolor lumbar, descartar complicaciones."
+  }
+]

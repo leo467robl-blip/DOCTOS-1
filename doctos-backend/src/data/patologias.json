@@ -1,0 +1,3535 @@
+[
+  {
+    "id": "P001",
+    "nombre": "Gripe",
+    "categoria": "Respiratorio",
+    "sintomas": [
+      {
+        "nombre": "fiebre",
+        "peso": 0.8
+      },
+      {
+        "nombre": "tos",
+        "peso": 0.6
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Hemaglutinina",
+      "farmaco_esencial": "Oseltamivir",
+      "simbolo": "NA"
+    },
+    "sistema_afectado": "Respiratoio",
+    "archivo_pdb": "gripe.pdb"
+  },
+  {
+    "id": "P002",
+    "nombre": "Migraña",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "cefalea",
+        "peso": 0.9
+      },
+      {
+        "nombre": "fotofobia",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "CGRP",
+      "farmaco_esencial": "Erenumab",
+      "simbolo": "CALCA"
+    },
+    "sistema_afectado": "Neurológico",
+    "archivo_pdb": "migraña.pdb"
+  },
+  {
+    "id": "P003",
+    "nombre": "Infección Urinaria",
+    "categoria": "Renal",
+    "sintomas": [
+      {
+        "nombre": "disuria",
+        "peso": 0.9
+      },
+      {
+        "nombre": "poliuria",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "FimH",
+      "farmaco_esencial": "Ciprofloxacino"
+    },
+    "sistema_afectado": "Renal",
+    "archivo_pdb": "infección_urinaria.pdb"
+  },
+  {
+    "id": "P004",
+    "nombre": "Neumonía",
+    "categoria": "Respiratorio",
+    "sintomas": [
+      {
+        "nombre": "disnea",
+        "peso": 0.8
+      },
+      {
+        "nombre": "expectoracion",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Pneumolisina",
+      "farmaco_esencial": "Amoxicilina"
+    },
+    "sistema_afectado": "Respiratorio",
+    "archivo_pdb": "neumonía.pdb"
+  },
+  {
+    "id": "P005",
+    "nombre": "COVID-19",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "anosmia",
+        "peso": 1
+      },
+      {
+        "nombre": "disgeusia",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Spike Protein",
+      "farmaco_esencial": "Remdesivir",
+      "simbolo": "S_SARS2"
+    },
+    "sistema_afectado": "Respiratorio",
+    "archivo_pdb": "covid-19.pdb"
+  },
+  {
+    "id": "P006",
+    "nombre": "Anemia",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "palidez",
+        "peso": 0.8
+      },
+      {
+        "nombre": "astenia",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Ferritina",
+      "farmaco_esencial": "Sulfato Ferroso",
+      "simbolo": "HBA1"
+    },
+    "sistema_afectado": "Circulatorio",
+    "archivo_pdb": "anemia.pdb"
+  },
+  {
+    "id": "P007",
+    "nombre": "Tuberculosis",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "hemoptisis",
+        "peso": 0.9
+      },
+      {
+        "nombre": "sudoracion nocturna",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Antigeno 85",
+      "farmaco_esencial": "Isoniazida"
+    },
+    "sistema_afectado": "Respiratorio",
+    "archivo_pdb": "tuberculosis.pdb"
+  },
+  {
+    "id": "P008",
+    "nombre": "Mal de Montaña (Soroche)",
+    "categoria": "Altura",
+    "sintomas": [
+      {
+        "nombre": "cefalea",
+        "peso": 0.8
+      },
+      {
+        "nombre": "vertigo",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "HIF-1a",
+      "farmaco_esencial": "Acetazolamida"
+    },
+    "sistema_afectado": "Multisistémico",
+    "archivo_pdb": "mal_de_montaña_(soroche).pdb"
+  },
+  {
+    "id": "P009",
+    "nombre": "Escorbuto",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "sangrado de encias",
+        "peso": 0.9
+      },
+      {
+        "nombre": "equimosis",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Colageno Hidroxilasa",
+      "farmaco_esencial": "Vitamina C"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "escorbuto.pdb"
+  },
+  {
+    "id": "P010",
+    "nombre": "Pelagra",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "dermatitis",
+        "peso": 0.8
+      },
+      {
+        "nombre": "diarrea",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "NAD+ Sintetasa",
+      "farmaco_esencial": "Niacina (B3)"
+    },
+    "sistema_afectado": "Multisistémico",
+    "archivo_pdb": "pelagra.pdb"
+  },
+  {
+    "id": "P011",
+    "nombre": "Gastritis",
+    "categoria": "Digestivo",
+    "sintomas": [
+      {
+        "nombre": "epigastralgia",
+        "peso": 0.8
+      },
+      {
+        "nombre": "pirosis",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "H+/K+-ATPasa",
+      "farmaco_esencial": "Omeprazol",
+      "simbolo": "VacA"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "gastritis.pdb"
+  },
+  {
+    "id": "P012",
+    "nombre": "Diabetes",
+    "categoria": "Endocrino",
+    "sintomas": [
+      {
+        "nombre": "polidipsia",
+        "peso": 0.9
+      },
+      {
+        "nombre": "polifagia",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Insulina",
+      "farmaco_esencial": "Metformina",
+      "simbolo": "INS"
+    },
+    "sistema_afectado": "Endocrino",
+    "archivo_pdb": "diabetes.pdb"
+  },
+  {
+    "id": "P013",
+    "nombre": "Asma",
+    "categoria": "Respiratorio",
+    "sintomas": [
+      {
+        "nombre": "sibilancias",
+        "peso": 0.9
+      },
+      {
+        "nombre": "tos",
+        "peso": 0.4
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "IgE",
+      "farmaco_esencial": "Salbutamol"
+    },
+    "sistema_afectado": "Respiratorio",
+    "archivo_pdb": "asma.pdb"
+  },
+  {
+    "id": "P014",
+    "nombre": "Dengue",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "mialgia",
+        "peso": 0.8
+      },
+      {
+        "nombre": "fiebre",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "NS1",
+      "farmaco_esencial": "Paracetamol"
+    },
+    "sistema_afectado": "Multisistémico",
+    "archivo_pdb": "dengue.pdb"
+  },
+  {
+    "id": "P015",
+    "nombre": "Malaria",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "escalofrios",
+        "peso": 0.9
+      },
+      {
+        "nombre": "ictericia",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "LDH Plasmodium",
+      "farmaco_esencial": "Artemisinina"
+    },
+    "sistema_afectado": "Circulatorio",
+    "archivo_pdb": "malaria.pdb"
+  },
+  {
+    "id": "P016",
+    "nombre": "Zika",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "conjuntivitis",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ZIKV-E",
+      "farmaco_esencial": "Reposo"
+    },
+    "sistema_afectado": "Multisistémico",
+    "archivo_pdb": "zika.pdb"
+  },
+  {
+    "id": "P017",
+    "nombre": "Chikungunya",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "artritis",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "CHIKV-E1",
+      "farmaco_esencial": "Naproxeno"
+    },
+    "sistema_afectado": "Osteomuscular",
+    "archivo_pdb": "chikungunya.pdb"
+  },
+  {
+    "id": "P018",
+    "nombre": "Duchenne",
+    "categoria": "Genetico",
+    "sintomas": [
+      {
+        "nombre": "debilidad muscular",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Distrofina",
+      "farmaco_esencial": "Eteplirsen",
+      "simbolo": "DMD"
+    },
+    "sistema_afectado": "Muscular",
+    "archivo_pdb": "duchenne.pdb"
+  },
+  {
+    "id": "P019",
+    "nombre": "Hepatitis A",
+    "categoria": "Hepatobilial",
+    "sintomas": [
+      {
+        "nombre": "ictericia",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "HAV Ag",
+      "farmaco_esencial": "Soporte"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "hepatitis_a.pdb"
+  },
+  {
+    "id": "P020",
+    "nombre": "Hepatitis B",
+    "categoria": "Hepatobilial",
+    "sintomas": [
+      {
+        "nombre": "coluria",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "HBsAg",
+      "farmaco_esencial": "Tenofovir"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "hepatitis_b.pdb"
+  },
+  {
+    "id": "P021",
+    "nombre": "Amebiasis",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "diarrea",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "E.histolytica",
+      "farmaco_esencial": "Metronidazol"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "amebiasis.pdb"
+  },
+  {
+    "id": "P022",
+    "nombre": "Giardiasis",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "esteatorrea",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "G.lamblia",
+      "farmaco_esencial": "Tinidazol"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "giardiasis.pdb"
+  },
+  {
+    "id": "P023",
+    "nombre": "Colera",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "diarrea acuosa",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "CtxA",
+      "farmaco_esencial": "Doxiciclina"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "colera.pdb"
+  },
+  {
+    "id": "P024",
+    "nombre": "Fiebre Tifoidea",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "fiebre prolongada",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "H-antigen",
+      "farmaco_esencial": "Ceftriaxona"
+    },
+    "sistema_afectado": "Multisistémico",
+    "archivo_pdb": "fiebre_tifoidea.pdb"
+  },
+  {
+    "id": "P025",
+    "nombre": "Bronquitis",
+    "categoria": "Respiratorio",
+    "sintomas": [
+      {
+        "nombre": "tos persistente",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Mucina",
+      "farmaco_esencial": "Broncodilatador"
+    },
+    "sistema_afectado": "Respiratorio",
+    "archivo_pdb": "bronquitis.pdb"
+  },
+  {
+    "id": "P026",
+    "nombre": "Enfisema",
+    "categoria": "Respiratorio",
+    "sintomas": [
+      {
+        "nombre": "disnea progresiva",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Elastasa",
+      "farmaco_esencial": "Oxigeno"
+    },
+    "sistema_afectado": "Respiratorio",
+    "archivo_pdb": "enfisema.pdb"
+  },
+  {
+    "id": "P027",
+    "nombre": "Fibrosis Quistica",
+    "categoria": "Genetico",
+    "sintomas": [
+      {
+        "nombre": "tos cronica",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "CFTR",
+      "farmaco_esencial": "Ivacaftor"
+    },
+    "sistema_afectado": "Respiratorio",
+    "archivo_pdb": "fibrosis_quistica.pdb"
+  },
+  {
+    "id": "P028",
+    "nombre": "Otitis",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "otalgia",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "PBP",
+      "farmaco_esencial": "Amoxicilina"
+    },
+    "sistema_afectado": "Sensorial",
+    "archivo_pdb": "otitis.pdb"
+  },
+  {
+    "id": "P029",
+    "nombre": "Sinusitis",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "congestion nasal",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "PBP",
+      "farmaco_esencial": "Loratadina"
+    },
+    "sistema_afectado": "Respiratorio",
+    "archivo_pdb": "sinusitis.pdb"
+  },
+  {
+    "id": "P030",
+    "nombre": "Faringitis",
+    "categoria": "Infeccioso",
+    "sintomas": [
+      {
+        "nombre": "odinofagia",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Streptolysin",
+      "farmaco_esencial": "Penicilina"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "faringitis.pdb"
+  },
+  {
+    "id": "P031",
+    "nombre": "Cistitis",
+    "categoria": "Renal",
+    "sintomas": [
+      {
+        "nombre": "disuria",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Uroplakina",
+      "farmaco_esencial": "Nitrofurantoina"
+    },
+    "sistema_afectado": "Renal",
+    "archivo_pdb": "cistitis.pdb"
+  },
+  {
+    "id": "P032",
+    "nombre": "Pielonefritis",
+    "categoria": "Renal",
+    "sintomas": [
+      {
+        "nombre": "fiebre",
+        "peso": 0.8
+      },
+      {
+        "nombre": "dolor lumbar",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "TBP",
+      "farmaco_esencial": "Gentamicina"
+    },
+    "sistema_afectado": "Renal",
+    "archivo_pdb": "pielonefritis.pdb"
+  },
+  {
+    "id": "P033",
+    "nombre": "Calculos Renales",
+    "categoria": "Renal",
+    "sintomas": [
+      {
+        "nombre": "colico renal",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Osteopontina",
+      "farmaco_esencial": "Tamsulosina"
+    },
+    "sistema_afectado": "Renal",
+    "archivo_pdb": "calculos_renales.pdb"
+  },
+  {
+    "id": "P034",
+    "nombre": "Hipotiroidismo",
+    "categoria": "Endocrino",
+    "sintomas": [
+      {
+        "nombre": "bradicardia",
+        "peso": 0.7
+      },
+      {
+        "nombre": "intolerancia al frio",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "TPO",
+      "farmaco_esencial": "Levotiroxina",
+      "simbolo": "TPO"
+    },
+    "sistema_afectado": "Endocrino",
+    "archivo_pdb": "hipotiroidismo.pdb"
+  },
+  {
+    "id": "P035",
+    "nombre": "Hipertiroidismo",
+    "categoria": "Endocrino",
+    "sintomas": [
+      {
+        "nombre": "taquicardia",
+        "peso": 0.8
+      },
+      {
+        "nombre": "exoftalmos",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "TSH-R",
+      "farmaco_esencial": "Metimazol"
+    },
+    "sistema_afectado": "Endocrino",
+    "archivo_pdb": "hipertiroidismo.pdb"
+  },
+  {
+    "id": "P036",
+    "nombre": "Enfermedad de Cushing",
+    "categoria": "Endocrino",
+    "sintomas": [
+      {
+        "nombre": "obesidad central",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ACTH",
+      "farmaco_esencial": "Ketoconazol"
+    },
+    "sistema_afectado": "Endocrino",
+    "archivo_pdb": "enfermedad_de_cushing.pdb"
+  },
+  {
+    "id": "P037",
+    "nombre": "Addison",
+    "categoria": "Endocrino",
+    "sintomas": [
+      {
+        "nombre": "hiperpigmentacion",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "21-hidroxilasa",
+      "farmaco_esencial": "Hidrocortisona"
+    },
+    "sistema_afectado": "Endocrino",
+    "archivo_pdb": "addison.pdb"
+  },
+  {
+    "id": "P038",
+    "nombre": "Acromegalia",
+    "categoria": "Endocrino",
+    "sintomas": [
+      {
+        "nombre": "crecimiento oseo",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "GH",
+      "farmaco_esencial": "Octreotida"
+    },
+    "sistema_afectado": "Endocrino",
+    "archivo_pdb": "acromegalia.pdb"
+  },
+  {
+    "id": "P039",
+    "nombre": "Anemia Perniciosa",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "glositis",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Factor Intrinseco",
+      "farmaco_esencial": "Vitamina B12"
+    },
+    "sistema_afectado": "Circulatorio",
+    "archivo_pdb": "anemia_perniciosa.pdb"
+  },
+  {
+    "id": "P040",
+    "nombre": "Raquitismo",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "deformidad osea",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "VDR",
+      "farmaco_esencial": "Vitamina D"
+    },
+    "sistema_afectado": "Osteomuscular",
+    "archivo_pdb": "raquitismo.pdb"
+  },
+  {
+    "id": "P041",
+    "nombre": "Beriberi",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "edema",
+        "peso": 0.6
+      },
+      {
+        "nombre": "neuritis",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Tiamina Pirofosfato",
+      "farmaco_esencial": "Vitamina B1 (Tiamina)"
+    },
+    "sistema_afectado": "Nervioso",
+    "archivo_pdb": "beriberi.pdb"
+  },
+  {
+    "id": "P042",
+    "nombre": "Ceguera Nocturna",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "vision deficiente",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Rodopsina",
+      "farmaco_esencial": "Vitamina A"
+    },
+    "sistema_afectado": "Sensorial",
+    "archivo_pdb": "ceguera_nocturna.pdb"
+  },
+  {
+    "id": "P043",
+    "nombre": "Bocio Endemico",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "aumento de tiroides",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Tiroglobulina",
+      "farmaco_esencial": "Yodo"
+    },
+    "sistema_afectado": "Endocrino",
+    "archivo_pdb": "bocio_endemico.pdb"
+  },
+  {
+    "id": "P044",
+    "nombre": "Kwashiorkor",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "ascitis",
+        "peso": 0.9
+      },
+      {
+        "nombre": "edema maleolar",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Albumina",
+      "farmaco_esencial": "Proteinas"
+    },
+    "sistema_afectado": "Multisistémico",
+    "archivo_pdb": "kwashiorkor.pdb"
+  },
+  {
+    "id": "P045",
+    "nombre": "Marasmo",
+    "categoria": "Nutricional",
+    "sintomas": [
+      {
+        "nombre": "emaciacion",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Glucogeno",
+      "farmaco_esencial": "Calorias"
+    },
+    "sistema_afectado": "Multisistémico",
+    "archivo_pdb": "marasmo.pdb"
+  },
+  {
+    "id": "P046",
+    "nombre": "Malaria Falciparum",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "fiebre terciaria",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "HRP2",
+      "farmaco_esencial": "Quinina"
+    },
+    "sistema_afectado": "Circulatorio",
+    "archivo_pdb": "malaria_falciparum.pdb"
+  },
+  {
+    "id": "P047",
+    "nombre": "Leishmaniasis",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "ulcera cutanea",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "gp63",
+      "farmaco_esencial": "Antimoniales"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "leishmaniasis.pdb"
+  },
+  {
+    "id": "P048",
+    "nombre": "Chagas",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "cardiomegalia",
+        "peso": 0.7
+      },
+      {
+        "nombre": "signo de Romaña",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Cruzipaina",
+      "farmaco_esencial": "Benznidazol"
+    },
+    "sistema_afectado": "Cardiovascular",
+    "archivo_pdb": "chagas.pdb"
+  },
+  {
+    "id": "P049",
+    "nombre": "Toxoplasmosis",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "linfadenopatia",
+        "peso": 0.6
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "SAG1",
+      "farmaco_esencial": "Pirimetamina"
+    },
+    "sistema_afectado": "Inmunológico",
+    "archivo_pdb": "toxoplasmosis.pdb"
+  },
+  {
+    "id": "P050",
+    "nombre": "Ascariasis",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "tos seca",
+        "peso": 0.4
+      },
+      {
+        "nombre": "dolor abdominal",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "L3-Ag",
+      "farmaco_esencial": "Albendazol"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "ascariasis.pdb"
+  },
+  {
+    "id": "P051",
+    "nombre": "Teniasis",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "segmentos en heces",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Paratropina",
+      "farmaco_esencial": "Praziquantel"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "teniasis.pdb"
+  },
+  {
+    "id": "P052",
+    "nombre": "Cisticercosis",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "convulsiones",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "gp50",
+      "farmaco_esencial": "Albendazol"
+    },
+    "sistema_afectado": "Nervioso",
+    "archivo_pdb": "cisticercosis.pdb"
+  },
+  {
+    "id": "P053",
+    "nombre": "Hidatidosis",
+    "categoria": "Parasitosis",
+    "sintomas": [
+      {
+        "nombre": "quiste hepatico",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Ag5",
+      "farmaco_esencial": "Cirugia"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "hidatidosis.pdb"
+  },
+  {
+    "id": "P054",
+    "nombre": "Sarna (Escabiosis)",
+    "categoria": "Tegumentario",
+    "sintomas": [
+      {
+        "nombre": "prurito nocturno",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Sar s1",
+      "farmaco_esencial": "Permetrina"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "sarna_(escabiosis).pdb"
+  },
+  {
+    "id": "P055",
+    "nombre": "Pediculosis",
+    "categoria": "Tegumentario",
+    "sintomas": [
+      {
+        "nombre": "prurito cabelludo",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Acrilasa",
+      "farmaco_esencial": "Dimeticona"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "pediculosis.pdb"
+  },
+  {
+    "id": "P056",
+    "nombre": "Dermatitis Atopica",
+    "categoria": "Tegumentario",
+    "sintomas": [
+      {
+        "nombre": "eccema",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Filagrina",
+      "farmaco_esencial": "Corticoides"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "dermatitis_atopica.pdb"
+  },
+  {
+    "id": "P057",
+    "nombre": "Psoriasis",
+    "categoria": "Tegumentario",
+    "sintomas": [
+      {
+        "nombre": "placas eritematosas",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "TNF-a",
+      "farmaco_esencial": "Metotrexato"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "psoriasis.pdb"
+  },
+  {
+    "id": "P058",
+    "nombre": "Acne Vulgaris",
+    "categoria": "Tegumentario",
+    "sintomas": [
+      {
+        "nombre": "pustulas",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Lipasa bacteriana",
+      "farmaco_esencial": "Isotretinoina"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "acne_vulgaris.pdb"
+  },
+  {
+    "id": "P059",
+    "nombre": "Melanoma",
+    "categoria": "Oncologico",
+    "sintomas": [
+      {
+        "nombre": "nevo asimetrico",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "BRAF",
+      "farmaco_esencial": "Vemurafenib"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "melanoma.pdb"
+  },
+  {
+    "id": "P060",
+    "nombre": "Carcinoma Basocelular",
+    "categoria": "Oncologico",
+    "sintomas": [
+      {
+        "nombre": "perla telangiectasica",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "PTCH1",
+      "farmaco_esencial": "Imiquimod"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "carcinoma_basocelular.pdb"
+  },
+  {
+    "id": "P061",
+    "nombre": "Anemia Falciforme",
+    "categoria": "Genetico",
+    "sintomas": [
+      {
+        "nombre": "crisis oclusiva",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Hemoglobina S",
+      "farmaco_esencial": "Hidroxiurea"
+    },
+    "sistema_afectado": "Circulatorio",
+    "archivo_pdb": "anemia_falciforme.pdb"
+  },
+  {
+    "id": "P062",
+    "nombre": "Talasemia",
+    "categoria": "Genetico",
+    "sintomas": [
+      {
+        "nombre": "microcitosis",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Globina Alfa/Beta",
+      "farmaco_esencial": "Transfusion"
+    },
+    "sistema_afectado": "Circulatorio",
+    "archivo_pdb": "talasemia.pdb"
+  },
+  {
+    "id": "P063",
+    "nombre": "Hemofilia A",
+    "categoria": "Genetico",
+    "sintomas": [
+      {
+        "nombre": "hemartrosis",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Factor VIII",
+      "farmaco_esencial": "Desmopresina"
+    },
+    "sistema_afectado": "Circulatorio",
+    "archivo_pdb": "hemofilia_a.pdb"
+  },
+  {
+    "id": "P064",
+    "nombre": "Hemofilia B",
+    "categoria": "Genetico",
+    "sintomas": [
+      {
+        "nombre": "sangrado prolongado",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Factor IX",
+      "farmaco_esencial": "Concentrado F-IX"
+    },
+    "sistema_afectado": "Circulatorio",
+    "archivo_pdb": "hemofilia_b.pdb"
+  },
+  {
+    "id": "P065",
+    "nombre": "Von Willebrand",
+    "categoria": "Genetico",
+    "sintomas": [
+      {
+        "nombre": "epistaxis",
+        "peso": 0.7
+      },
+      {
+        "nombre": "metrorragia",
+        "peso": 0.6
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "vWF",
+      "farmaco_esencial": "vWF/FVIII"
+    },
+    "sistema_afectado": "Circulatorio",
+    "archivo_pdb": "von_willebrand.pdb"
+  },
+  {
+    "id": "P066",
+    "nombre": "Parkinson",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "temblor en reposo",
+        "peso": 0.9
+      },
+      {
+        "nombre": "bradicinesia",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Dopamina Receptor",
+      "farmaco_esencial": "Levodopa"
+    },
+    "sistema_afectado": "Nervioso",
+    "archivo_pdb": "parkinson.pdb"
+  },
+  {
+    "id": "P067",
+    "nombre": "Alzheimer",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "amnesia",
+        "peso": 0.9
+      },
+      {
+        "nombre": "desorientacion",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Beta-amiloide",
+      "farmaco_esencial": "Donepezilo",
+      "simbolo": "APP_AB42"
+    },
+    "sistema_afectado": "Nervioso",
+    "archivo_pdb": "alzheimer.pdb"
+  },
+  {
+    "id": "P068",
+    "nombre": "Esclerosis Multiple",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "neuritis optica",
+        "peso": 0.8
+      },
+      {
+        "nombre": "parestesias",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Mielina",
+      "farmaco_esencial": "Interferon"
+    },
+    "sistema_afectado": "Nervioso",
+    "archivo_pdb": "esclerosis_multiple.pdb"
+  },
+  {
+    "id": "P069",
+    "nombre": "Epilepsia",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "crisis convulsiva",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Canal de Sodio",
+      "farmaco_esencial": "Valproato"
+    },
+    "sistema_afectado": "Nervioso",
+    "archivo_pdb": "epilepsia.pdb"
+  },
+  {
+    "id": "P070",
+    "nombre": "ELA",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "fasciculaciones",
+        "peso": 0.8
+      },
+      {
+        "nombre": "atrofia muscular",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "SOD1",
+      "farmaco_esencial": "Riluzol"
+    },
+    "sistema_afectado": "Nervioso",
+    "archivo_pdb": "ela.pdb"
+  },
+  {
+    "id": "P071",
+    "nombre": "Artritis Reumatoide",
+    "categoria": "Inmunológico",
+    "sintomas": [
+      {
+        "nombre": "rigidez matinal",
+        "peso": 0.9
+      },
+      {
+        "nombre": "dolor articular",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Factor Reumatoide",
+      "farmaco_esencial": "Leflunomida"
+    },
+    "sistema_afectado": "Osteomuscular",
+    "archivo_pdb": "artritis_reumatoide.pdb"
+  },
+  {
+    "id": "P072",
+    "nombre": "Lupus (LES)",
+    "categoria": "Inmunológico",
+    "sintomas": [
+      {
+        "nombre": "eritema en alas de mariposa",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ANA",
+      "farmaco_esencial": "Hidroxicloroquina"
+    },
+    "sistema_afectado": "Multisistémico",
+    "archivo_pdb": "lupus_(les).pdb"
+  },
+  {
+    "id": "P073",
+    "nombre": "Sjogren",
+    "categoria": "Inmunológico",
+    "sintomas": [
+      {
+        "nombre": "xerostomia",
+        "peso": 0.9
+      },
+      {
+        "nombre": "xeroftalmia",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Ro/SSA",
+      "farmaco_esencial": "Pilocarpina"
+    },
+    "sistema_afectado": "Multisistémico",
+    "archivo_pdb": "sjogren.pdb"
+  },
+  {
+    "id": "P074",
+    "nombre": "Esclerodermia",
+    "categoria": "Inmunológico",
+    "sintomas": [
+      {
+        "nombre": "esclerodactilia",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Scl-70",
+      "farmaco_esencial": "Nintedanib"
+    },
+    "sistema_afectado": "Tegumentario",
+    "archivo_pdb": "esclerodermia.pdb"
+  },
+  {
+    "id": "P075",
+    "nombre": "Anquilopoyetica",
+    "categoria": "Inmunológico",
+    "sintomas": [
+      {
+        "nombre": "dolor sacroiliaco",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "HLA-B27",
+      "farmaco_esencial": "Etanercept"
+    },
+    "sistema_afectado": "Osteomuscular",
+    "archivo_pdb": "anquilopoyetica.pdb"
+  },
+  {
+    "id": "P076",
+    "nombre": "Infarto Agudo Miocardio",
+    "categoria": "Cardiovascular",
+    "sintomas": [
+      {
+        "nombre": "dolor precordial",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Troponina I",
+      "farmaco_esencial": "Aspirina"
+    },
+    "sistema_afectado": "Cardiovascular",
+    "archivo_pdb": "infarto_agudo_miocardio.pdb"
+  },
+  {
+    "id": "P077",
+    "nombre": "Insuficiencia Cardiaca",
+    "categoria": "Cardiovascular",
+    "sintomas": [
+      {
+        "nombre": "ortopnea",
+        "peso": 0.9
+      },
+      {
+        "nombre": "edema maleolar",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "BNP",
+      "farmaco_esencial": "Furosemida"
+    },
+    "sistema_afectado": "Cardiovascular",
+    "archivo_pdb": "insuficiencia_cardiaca.pdb"
+  },
+  {
+    "id": "P078",
+    "nombre": "Fibrilacion Auricular",
+    "categoria": "Cardiovascular",
+    "sintomas": [
+      {
+        "nombre": "palpitaciones",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Canal de Potasio",
+      "farmaco_esencial": "Warfarina"
+    },
+    "sistema_afectado": "Cardiovascular",
+    "archivo_pdb": "fibrilacion_auricular.pdb"
+  },
+  {
+    "id": "P079",
+    "nombre": "Valvulopatia Mitral",
+    "categoria": "Cardiovascular",
+    "sintomas": [
+      {
+        "nombre": "soplo cardiaco",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Colageno Valvular",
+      "farmaco_esencial": "Soporte"
+    },
+    "sistema_afectado": "Cardiovascular",
+    "archivo_pdb": "valvulopatia_mitral.pdb"
+  },
+  {
+    "id": "P080",
+    "nombre": "Pericarditis",
+    "categoria": "Cardiovascular",
+    "sintomas": [
+      {
+        "nombre": "dolor toracico pleuritico",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Fibrina",
+      "farmaco_esencial": "Colquicina"
+    },
+    "sistema_afectado": "Cardiovascular",
+    "archivo_pdb": "pericarditis.pdb"
+  },
+  {
+    "id": "P081",
+    "nombre": "Apendicitis",
+    "categoria": "Digestivo",
+    "sintomas": [
+      {
+        "nombre": "McBurney positivo",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "CRP",
+      "farmaco_esencial": "Ceftriaxona"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "apendicitis.pdb"
+  },
+  {
+    "id": "P082",
+    "nombre": "Colecistitis",
+    "categoria": "Digestivo",
+    "sintomas": [
+      {
+        "nombre": "Murphy positivo",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Bilirrubina",
+      "farmaco_esencial": "Metronidazol"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "colecistitis.pdb"
+  },
+  {
+    "id": "P083",
+    "nombre": "Pancreatitis",
+    "categoria": "Digestivo",
+    "sintomas": [
+      {
+        "nombre": "dolor en cinturon",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Amilasa/Lipasa",
+      "farmaco_esencial": "Hidratacion"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "pancreatitis.pdb"
+  },
+  {
+    "id": "P084",
+    "nombre": "Cirrosis Hepatica",
+    "categoria": "Digestivo",
+    "sintomas": [
+      {
+        "nombre": "ascitis",
+        "peso": 0.9
+      },
+      {
+        "nombre": "estigmas hepaticos",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Albumina",
+      "farmaco_esencial": "Espironolactona"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "cirrosis_hepatica.pdb"
+  },
+  {
+    "id": "P085",
+    "nombre": "Hemorroides",
+    "categoria": "Digestivo",
+    "sintomas": [
+      {
+        "nombre": "proctorragia",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Plexo venoso",
+      "farmaco_esencial": "Lidocaina"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "hemorroides.pdb"
+  },
+  {
+    "id": "P086",
+    "nombre": "Enfermedad Celíaca",
+    "categoria": "Digestivo",
+    "sintomas": [
+      {
+        "nombre": "esteatorrea",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Antitransglutaminasa",
+      "farmaco_esencial": "Dieta Sin Gluten"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "enfermedad_celíaca.pdb"
+  },
+  {
+    "id": "P087",
+    "nombre": "Crohn",
+    "categoria": "Digestivo",
+    "sintomas": [
+      {
+        "nombre": "dolor abdominal cronico",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ASCA",
+      "farmaco_esencial": "Adalimumab"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "crohn.pdb"
+  },
+  {
+    "id": "P088",
+    "nombre": "Colitis Ulcerosa",
+    "categoria": "Digestivo",
+    "sintomas": [
+      {
+        "nombre": "diarrea sanguinolenta",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "p-ANCA",
+      "farmaco_esencial": "Mesalazina"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "colitis_ulcerosa.pdb"
+  },
+  {
+    "id": "P089",
+    "nombre": "Cancer Colon",
+    "categoria": "Oncologico",
+    "sintomas": [
+      {
+        "nombre": "cambio ritmo evacuatoio",
+        "peso": 0.7
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "CEA",
+      "farmaco_esencial": "Fluorouracilo"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "cancer_colon.pdb"
+  },
+  {
+    "id": "P090",
+    "nombre": "Cancer Gastrico",
+    "categoria": "Oncologico",
+    "sintomas": [
+      {
+        "nombre": "pesadez postprandial",
+        "peso": 0.6
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "CA 72.4",
+      "farmaco_esencial": "Cisplatino"
+    },
+    "sistema_afectado": "Digestivo",
+    "archivo_pdb": "cancer_gastrico.pdb"
+  },
+  {
+    "id": "P091",
+    "nombre": "Glaucoma",
+    "categoria": "Sensorial",
+    "sintomas": [
+      {
+        "nombre": "perdida vision periférica",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Presion Intraocular",
+      "farmaco_esencial": "Latanoprost"
+    },
+    "sistema_afectado": "Sensorial",
+    "archivo_pdb": "glaucoma.pdb"
+  },
+  {
+    "id": "P092",
+    "nombre": "Cataratas",
+    "categoria": "Sensorial",
+    "sintomas": [
+      {
+        "nombre": "opacidad del cristalino",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Cristalina",
+      "farmaco_esencial": "Cirugia"
+    },
+    "sistema_afectado": "Sensorial",
+    "archivo_pdb": "cataratas.pdb"
+  },
+  {
+    "id": "P093",
+    "nombre": "Conjuntivitis Bacteriana",
+    "categoria": "Sensorial",
+    "sintomas": [
+      {
+        "nombre": "legaña purulenta",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "PBP",
+      "farmaco_esencial": "Tobramicina"
+    },
+    "sistema_afectado": "Sensorial",
+    "archivo_pdb": "conjuntivitis_bacteriana.pdb"
+  },
+  {
+    "id": "P094",
+    "nombre": "Sordera Hereditaria",
+    "categoria": "Genetico",
+    "sintomas": [
+      {
+        "nombre": "hipoacusia bilateral",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Conexina 26",
+      "farmaco_esencial": "Audifono"
+    },
+    "sistema_afectado": "Sensorial",
+    "archivo_pdb": "sordera_hereditaria.pdb"
+  },
+  {
+    "id": "P095",
+    "nombre": "Vertigo Posicional",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "nire nistagmo",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Otolitos",
+      "farmaco_esencial": "Betahistina"
+    },
+    "sistema_afectado": "Sensorial",
+    "archivo_pdb": "vertigo_posicional.pdb"
+  },
+  {
+    "id": "P096",
+    "nombre": "Parkinson",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "marcha festinante",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Alfa-sinucleina",
+      "farmaco_esencial": "Levodopa"
+    },
+    "sistema_afectado": "Nervioso",
+    "archivo_pdb": "parkinson.pdb"
+  },
+  {
+    "id": "P097",
+    "nombre": "Enfermedad de Huntington",
+    "categoria": "Genetico",
+    "sintomas": [
+      {
+        "nombre": "corea",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Huntingtina",
+      "farmaco_esencial": "Tetrabenazina"
+    },
+    "sistema_afectado": "Nervioso",
+    "archivo_pdb": "enfermedad_de_huntington.pdb"
+  },
+  {
+    "id": "P098",
+    "nombre": "Fibromialgia",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "puntos dolorosos",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Sustancia P",
+      "farmaco_esencial": "Pregabalina"
+    },
+    "sistema_afectado": "Osteomuscular",
+    "archivo_pdb": "fibromialgia.pdb"
+  },
+  {
+    "id": "P099",
+    "nombre": "Sindrome Tunel Carpiano",
+    "categoria": "Neurologico",
+    "sintomas": [
+      {
+        "nombre": "Phalen positivo",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Nervio Mediano",
+      "farmaco_esencial": "Férula"
+    },
+    "sistema_afectado": "Osteomuscular",
+    "archivo_pdb": "sindrome_tunel_carpiano.pdb"
+  },
+  {
+    "id": "P100",
+    "nombre": "Depresion Mayor",
+    "categoria": "Psiquiatrico",
+    "sintomas": [
+      {
+        "nombre": "anhedonia",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "SERT",
+      "farmaco_esencial": "Sertralina"
+    },
+    "sistema_afectado": "Mental",
+    "archivo_pdb": "depresion_mayor.pdb"
+  },
+  {
+    "id": "P101",
+    "nombre": "Trastorno Bipolar",
+    "categoria": "Psiquiatrico",
+    "sintomas": [
+      {
+        "nombre": "episodio maniaco",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Canales Calcio",
+      "farmaco_esencial": "Litio"
+    },
+    "sistema_afectado": "Mental",
+    "archivo_pdb": "trastorno_bipolar.pdb"
+  },
+  {
+    "id": "P102",
+    "nombre": "Esquizofrenia",
+    "categoria": "Psiquiatrico",
+    "sintomas": [
+      {
+        "nombre": "alucinaciones",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Receptor D2",
+      "farmaco_esencial": "Risperidona"
+    },
+    "sistema_afectado": "Mental",
+    "archivo_pdb": "esquizofrenia.pdb"
+  },
+  {
+    "id": "P103",
+    "nombre": "Ansiedad Generalizada",
+    "categoria": "Psiquiatrico",
+    "sintomas": [
+      {
+        "nombre": "preocupacion excesiva",
+        "peso": 0.8
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "GABA-R",
+      "farmaco_esencial": "Alprazolam"
+    },
+    "sistema_afectado": "Mental",
+    "archivo_pdb": "ansiedad_generalizada.pdb"
+  },
+  {
+    "id": "P104",
+    "nombre": "TOC",
+    "categoria": "Psiquiatrico",
+    "sintomas": [
+      {
+        "nombre": "compulsiones rituales",
+        "peso": 0.9
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "5HT-R",
+      "farmaco_esencial": "Fluoxetina"
+    },
+    "sistema_afectado": "Mental",
+    "archivo_pdb": "toc.pdb"
+  },
+  {
+    "id": "P105",
+    "nombre": "Anorexia Nerviosa",
+    "categoria": "Psiquiatrico",
+    "sintomas": [
+      {
+        "nombre": "distorsion corporal",
+        "peso": 1
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "Leptina",
+      "farmaco_esencial": "Terapia"
+    },
+    "sistema_afectado": "Mental",
+    "archivo_pdb": "anorexia_nerviosa.pdb"
+  },
+  {
+    "id": "P106",
+    "nombre": "Gripe Tipo 106",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_106.pdb"
+  },
+  {
+    "id": "P107",
+    "nombre": "Gripe Tipo 107",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_107.pdb"
+  },
+  {
+    "id": "P108",
+    "nombre": "Gripe Tipo 108",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_108.pdb"
+  },
+  {
+    "id": "P109",
+    "nombre": "Gripe Tipo 109",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_109.pdb"
+  },
+  {
+    "id": "P110",
+    "nombre": "Gripe Tipo 110",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_110.pdb"
+  },
+  {
+    "id": "P111",
+    "nombre": "Gripe Tipo 111",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_111.pdb"
+  },
+  {
+    "id": "P112",
+    "nombre": "Gripe Tipo 112",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_112.pdb"
+  },
+  {
+    "id": "P113",
+    "nombre": "Gripe Tipo 113",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_113.pdb"
+  },
+  {
+    "id": "P114",
+    "nombre": "Gripe Tipo 114",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_114.pdb"
+  },
+  {
+    "id": "P115",
+    "nombre": "Gripe Tipo 115",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_115.pdb"
+  },
+  {
+    "id": "P116",
+    "nombre": "Gripe Tipo 116",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_116.pdb"
+  },
+  {
+    "id": "P117",
+    "nombre": "Gripe Tipo 117",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_117.pdb"
+  },
+  {
+    "id": "P118",
+    "nombre": "Gripe Tipo 118",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_118.pdb"
+  },
+  {
+    "id": "P119",
+    "nombre": "Gripe Tipo 119",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_119.pdb"
+  },
+  {
+    "id": "P120",
+    "nombre": "Gripe Tipo 120",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_120.pdb"
+  },
+  {
+    "id": "P121",
+    "nombre": "Gripe Tipo 121",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_121.pdb"
+  },
+  {
+    "id": "P122",
+    "nombre": "Gripe Tipo 122",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_122.pdb"
+  },
+  {
+    "id": "P123",
+    "nombre": "Gripe Tipo 123",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_123.pdb"
+  },
+  {
+    "id": "P124",
+    "nombre": "Gripe Tipo 124",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_124.pdb"
+  },
+  {
+    "id": "P125",
+    "nombre": "Gripe Tipo 125",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_125.pdb"
+  },
+  {
+    "id": "P126",
+    "nombre": "Gripe Tipo 126",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_126.pdb"
+  },
+  {
+    "id": "P127",
+    "nombre": "Gripe Tipo 127",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_127.pdb"
+  },
+  {
+    "id": "P128",
+    "nombre": "Gripe Tipo 128",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_128.pdb"
+  },
+  {
+    "id": "P129",
+    "nombre": "Gripe Tipo 129",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_129.pdb"
+  },
+  {
+    "id": "P130",
+    "nombre": "Gripe Tipo 130",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_130.pdb"
+  },
+  {
+    "id": "P131",
+    "nombre": "Gripe Tipo 131",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_131.pdb"
+  },
+  {
+    "id": "P132",
+    "nombre": "Gripe Tipo 132",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_132.pdb"
+  },
+  {
+    "id": "P133",
+    "nombre": "Gripe Tipo 133",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_133.pdb"
+  },
+  {
+    "id": "P134",
+    "nombre": "Gripe Tipo 134",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_134.pdb"
+  },
+  {
+    "id": "P135",
+    "nombre": "Gripe Tipo 135",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_135.pdb"
+  },
+  {
+    "id": "P136",
+    "nombre": "Gripe Tipo 136",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_136.pdb"
+  },
+  {
+    "id": "P137",
+    "nombre": "Gripe Tipo 137",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_137.pdb"
+  },
+  {
+    "id": "P138",
+    "nombre": "Gripe Tipo 138",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_138.pdb"
+  },
+  {
+    "id": "P139",
+    "nombre": "Gripe Tipo 139",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_139.pdb"
+  },
+  {
+    "id": "P140",
+    "nombre": "Gripe Tipo 140",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_140.pdb"
+  },
+  {
+    "id": "P141",
+    "nombre": "Gripe Tipo 141",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_141.pdb"
+  },
+  {
+    "id": "P142",
+    "nombre": "Gripe Tipo 142",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_142.pdb"
+  },
+  {
+    "id": "P143",
+    "nombre": "Gripe Tipo 143",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_143.pdb"
+  },
+  {
+    "id": "P144",
+    "nombre": "Gripe Tipo 144",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_144.pdb"
+  },
+  {
+    "id": "P145",
+    "nombre": "Gripe Tipo 145",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_145.pdb"
+  },
+  {
+    "id": "P146",
+    "nombre": "Gripe Tipo 146",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_146.pdb"
+  },
+  {
+    "id": "P147",
+    "nombre": "Gripe Tipo 147",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_147.pdb"
+  },
+  {
+    "id": "P148",
+    "nombre": "Gripe Tipo 148",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_148.pdb"
+  },
+  {
+    "id": "P149",
+    "nombre": "Gripe Tipo 149",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_149.pdb"
+  },
+  {
+    "id": "P150",
+    "nombre": "Gripe Tipo 150",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_150.pdb"
+  },
+  {
+    "id": "P151",
+    "nombre": "Gripe Tipo 151",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_151.pdb"
+  },
+  {
+    "id": "P152",
+    "nombre": "Gripe Tipo 152",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_152.pdb"
+  },
+  {
+    "id": "P153",
+    "nombre": "Gripe Tipo 153",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_153.pdb"
+  },
+  {
+    "id": "P154",
+    "nombre": "Gripe Tipo 154",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_154.pdb"
+  },
+  {
+    "id": "P155",
+    "nombre": "Gripe Tipo 155",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_155.pdb"
+  },
+  {
+    "id": "P156",
+    "nombre": "Gripe Tipo 156",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_156.pdb"
+  },
+  {
+    "id": "P157",
+    "nombre": "Gripe Tipo 157",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_157.pdb"
+  },
+  {
+    "id": "P158",
+    "nombre": "Gripe Tipo 158",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_158.pdb"
+  },
+  {
+    "id": "P159",
+    "nombre": "Gripe Tipo 159",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_159.pdb"
+  },
+  {
+    "id": "P160",
+    "nombre": "Gripe Tipo 160",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_160.pdb"
+  },
+  {
+    "id": "P161",
+    "nombre": "Gripe Tipo 161",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_161.pdb"
+  },
+  {
+    "id": "P162",
+    "nombre": "Gripe Tipo 162",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_162.pdb"
+  },
+  {
+    "id": "P163",
+    "nombre": "Gripe Tipo 163",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_163.pdb"
+  },
+  {
+    "id": "P164",
+    "nombre": "Gripe Tipo 164",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_164.pdb"
+  },
+  {
+    "id": "P165",
+    "nombre": "Gripe Tipo 165",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_165.pdb"
+  },
+  {
+    "id": "P166",
+    "nombre": "Gripe Tipo 166",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_166.pdb"
+  },
+  {
+    "id": "P167",
+    "nombre": "Gripe Tipo 167",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_167.pdb"
+  },
+  {
+    "id": "P168",
+    "nombre": "Gripe Tipo 168",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_168.pdb"
+  },
+  {
+    "id": "P169",
+    "nombre": "Gripe Tipo 169",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_169.pdb"
+  },
+  {
+    "id": "P170",
+    "nombre": "Gripe Tipo 170",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_170.pdb"
+  },
+  {
+    "id": "P171",
+    "nombre": "Gripe Tipo 171",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_171.pdb"
+  },
+  {
+    "id": "P172",
+    "nombre": "Gripe Tipo 172",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_172.pdb"
+  },
+  {
+    "id": "P173",
+    "nombre": "Gripe Tipo 173",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_173.pdb"
+  },
+  {
+    "id": "P174",
+    "nombre": "Gripe Tipo 174",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_174.pdb"
+  },
+  {
+    "id": "P175",
+    "nombre": "Gripe Tipo 175",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_175.pdb"
+  },
+  {
+    "id": "P176",
+    "nombre": "Gripe Tipo 176",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_176.pdb"
+  },
+  {
+    "id": "P177",
+    "nombre": "Gripe Tipo 177",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_177.pdb"
+  },
+  {
+    "id": "P178",
+    "nombre": "Gripe Tipo 178",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_178.pdb"
+  },
+  {
+    "id": "P179",
+    "nombre": "Gripe Tipo 179",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_179.pdb"
+  },
+  {
+    "id": "P180",
+    "nombre": "Gripe Tipo 180",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_180.pdb"
+  },
+  {
+    "id": "P181",
+    "nombre": "Gripe Tipo 181",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_181.pdb"
+  },
+  {
+    "id": "P182",
+    "nombre": "Gripe Tipo 182",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_182.pdb"
+  },
+  {
+    "id": "P183",
+    "nombre": "Gripe Tipo 183",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_183.pdb"
+  },
+  {
+    "id": "P184",
+    "nombre": "Gripe Tipo 184",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_184.pdb"
+  },
+  {
+    "id": "P185",
+    "nombre": "Gripe Tipo 185",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_185.pdb"
+  },
+  {
+    "id": "P186",
+    "nombre": "Gripe Tipo 186",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_186.pdb"
+  },
+  {
+    "id": "P187",
+    "nombre": "Gripe Tipo 187",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_187.pdb"
+  },
+  {
+    "id": "P188",
+    "nombre": "Gripe Tipo 188",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_188.pdb"
+  },
+  {
+    "id": "P189",
+    "nombre": "Gripe Tipo 189",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_189.pdb"
+  },
+  {
+    "id": "P190",
+    "nombre": "Gripe Tipo 190",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_190.pdb"
+  },
+  {
+    "id": "P191",
+    "nombre": "Gripe Tipo 191",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_191.pdb"
+  },
+  {
+    "id": "P192",
+    "nombre": "Gripe Tipo 192",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_192.pdb"
+  },
+  {
+    "id": "P193",
+    "nombre": "Gripe Tipo 193",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_193.pdb"
+  },
+  {
+    "id": "P194",
+    "nombre": "Gripe Tipo 194",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_194.pdb"
+  },
+  {
+    "id": "P195",
+    "nombre": "Gripe Tipo 195",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_195.pdb"
+  },
+  {
+    "id": "P196",
+    "nombre": "Gripe Tipo 196",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_196.pdb"
+  },
+  {
+    "id": "P197",
+    "nombre": "Gripe Tipo 197",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_197.pdb"
+  },
+  {
+    "id": "P198",
+    "nombre": "Gripe Tipo 198",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_198.pdb"
+  },
+  {
+    "id": "P199",
+    "nombre": "Gripe Tipo 199",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_199.pdb"
+  },
+  {
+    "id": "P200",
+    "nombre": "Gripe Tipo 200",
+    "categoria": "General",
+    "sintomas": [
+      {
+        "nombre": "fatiga",
+        "peso": 0.5
+      }
+    ],
+    "precision_molecular": {
+      "proteina": "ProteinaX",
+      "farmaco_esencial": "FarmacoX"
+    },
+    "sistema_afectado": "General",
+    "archivo_pdb": "gripe_tipo_200.pdb"
+  }
+]

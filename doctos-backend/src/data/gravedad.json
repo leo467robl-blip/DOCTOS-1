@@ -1,0 +1,26 @@
+[
+  {
+    "enfermedad": "Infarto Agudo de Miocardio",
+    "nivel": "grave"
+  },
+  {
+    "enfermedad": "COVID-19",
+    "nivel": "moderado"
+  },
+  {
+    "enfermedad": "Infección Respiratoria Aguda",
+    "nivel": "moderado"
+  },
+  {
+    "enfermedad": "Infección urinaria",
+    "nivel": "moderado"
+  },
+  {
+    "enfermedad": "Gripe",
+    "nivel": "leve"
+  },
+  {
+    "enfermedad": "Migraña",
+    "nivel": "leve"
+  }
+]

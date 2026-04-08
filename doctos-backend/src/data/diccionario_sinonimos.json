@@ -1,0 +1,159 @@
+{
+    "cefalea": [
+        "dolor de cabeza",
+        "migraña",
+        "pesadez en la cabeza",
+        "cefalgia"
+    ],
+    "fiebre": [
+        "hipertermia",
+        "temperatura alta",
+        "calentura"
+    ],
+    "disnea": [
+        "falta de aire",
+        "ahogo",
+        "dificultad para respirar",
+        "sofocación"
+    ],
+    "astenia": [
+        "fatiga",
+        "cansancio extremo",
+        "debilidad",
+        "decaimiento"
+    ],
+    "adinamia": [
+        "con falta de ganas",
+        "sin energía",
+        "flojera"
+    ],
+    "odinofagia": [
+        "dolor al tragar",
+        "dolor de garganta",
+        "ardor en la garganta"
+    ],
+    "disfagia": [
+        "dificultad al tragar",
+        "atoro al comer"
+    ],
+    "poliuria": [
+        "orinar mucho",
+        "orina frecuente"
+    ],
+    "polidipsia": [
+        "mucha sed",
+        "sed excesiva"
+    ],
+    "polifagia": [
+        "mucha hambre",
+        "hambre voraz"
+    ],
+    "nicturia": [
+        "orinar de noche",
+        "levantarse a orinar"
+    ],
+    "hematuria": [
+        "sangre en la orina",
+        "orina roja"
+    ],
+    "coluria": [
+        "orina oscura",
+        "orina como té",
+        "orina café"
+    ],
+    "acolia": [
+        "heces blancas",
+        "deposición pálida"
+    ],
+    "ictericia": [
+        "ojos amarillos",
+        "piel amarilla"
+    ],
+    "alopecia": [
+        "caída de cabello",
+        "calvicie",
+        "perder pelo"
+    ],
+    "prurito": [
+        "picazón",
+        "comezón",
+        "escozor",
+        "rasquiña"
+    ],
+    "epistaxis": [
+        "sangrado de nariz",
+        "hemorragia nasal"
+    ],
+    "hematemesis": [
+        "vómito con sangre"
+    ],
+    "hemoptisis": [
+        "tos con sangre",
+        "expectoración con sangre"
+    ],
+    "melena": [
+        "heces negras",
+        "deposición como brea"
+    ],
+    "rectorragia": [
+        "sangre por el recto",
+        "sangre al defecar"
+    ],
+    "sincope": [
+        "desmayo",
+        "pérdida de conciencia"
+    ],
+    "lipotimia": [
+        "mareo",
+        "desvanecimiento"
+    ],
+    "acufenos": [
+        "pitidos en el oído",
+        "zumbido en los oídos"
+    ],
+    "fosfenos": [
+        "ver lucecitas",
+        "destellos visuales"
+    ],
+    "amenorrea": [
+        "falta de regla",
+        "ausencia de menstruación"
+    ],
+    "dismenorrea": [
+        "dolor de regla",
+        "cólicos menstruales"
+    ],
+    "metrorragia": [
+        "sangrado vaginal fuera de ciclo"
+    ],
+    "leucorrea": [
+        "flujo blanco",
+        "descenso vaginal"
+    ],
+    "tenesmo": [
+        "ganas constantes de ir al baño",
+        "sensación de no terminar"
+    ],
+    "meteorismo": [
+        "gases",
+        "inflamación abdominal",
+        "panza hinchada"
+    ],
+    "parestesia": [
+        "hormigueo",
+        "entumecimiento",
+        "calambres"
+    ],
+    "mialgia": [
+        "dolor muscular",
+        "dolor de cuerpo",
+        "agujetas"
+    ],
+    "artralgia": [
+        "dolor de articulaciones",
+        "dolor de coyunturas"
+    ],
+    "singulto": [
+        "hipo"
+    ]
+}

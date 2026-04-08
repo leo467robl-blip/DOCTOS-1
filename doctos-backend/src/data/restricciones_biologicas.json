@@ -1,0 +1,90 @@
+{
+    "exclusiones_sexo": {
+        "Prostatitis": "M",
+        "Endometriosis": "F",
+        "Ovario Poliquístico": "F",
+        "Cáncer de Próstata": "M",
+        "Cáncer de Testículo": "M",
+        "Cáncer de Cuello Uterino": "F",
+        "Vaginosis": "F",
+        "Orquitis": "M"
+    },
+    "rangos_edad": {
+        "Demencia Senil": {
+            "min": 18,
+            "alerta_critica": "Incoherencia Grave: Diagnóstico de demencia senil en menores de 18 años."
+        },
+        "Alzheimer": {
+            "min": 15,
+            "alerta_critica": "Incoherencia: Diagnóstico de Alzheimer improbable en edad pediátrica."
+        },
+        "Costra Láctea": {
+            "max": 3
+        },
+        "Pubertad Precoz": {
+            "max": 12
+        },
+        "Osteoporosis": {
+            "min": 35
+        }
+    },
+    "sintomas_excluyentes": {
+        "sexo": {
+            "Dolor testicular": "M",
+            "Menstruación irregular": "F",
+            "Secreción vaginal": "F",
+            "Dolor de próstata": "M",
+            "Flujo vaginal": "F",
+            "Sangrado posmenopáusico": "F"
+        },
+        "edad": {
+            "Costra láctea": {
+                "max": 2
+            },
+            "Caída de dientes de leche": {
+                "max": 14
+            },
+            "Bochornos": {
+                "min": 35
+            },
+            "Incontinencia por próstata": {
+                "min": 40
+            }
+        }
+    },
+    "incompatibilidad_sistemas": {
+        "Respiratorio": [
+            "Gripe",
+            "COVID-19",
+            "Neumonía",
+            "Bronquitis"
+        ],
+        "Neurológico": [
+            "Migraña",
+            "Cefalea tensional",
+            "Alzheimer"
+        ],
+        "Renal": [
+            "Infección urinaria",
+            "Cálculos renales"
+        ],
+        "Digestivo": [
+            "Gastritis",
+            "Gastroenteritis"
+        ]
+    },
+    "sintomas_antagonicos": [
+        [
+            "Bradicardia",
+            "Taquicardia"
+        ],
+        [
+            "Hipotensión",
+            "Hipertensión"
+        ],
+        [
+            "Estreñimiento",
+            "Diarrea"
+        ]
+    ]
+}

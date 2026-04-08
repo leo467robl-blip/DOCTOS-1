@@ -1,0 +1,25 @@
+{
+  "dolor de cabeza": "cefalea",
+  "jaqueca": "cefalea",
+  "dolor craneal": "cefalea",
+
+  "cansancio": "fatiga",
+  "agotamiento": "fatiga",
+
+  "falta de aire": "disnea",
+  "dificultad para respirar": "disnea",
+
+  "ardor estomacal": "acidez",
+  "quemazón": "acidez",
+
+  "ganas de orinar": "urgencia urinaria",
+  "orinar mucho": "poliuria",
+
+  "sed excesiva": "polidipsia",
+
+  "dolor en el pecho": "dolor toracico",
+
+  "nariz tapada": "congestion nasal",
+
+  "perdida de olfato": "pérdida de olfato"
+}

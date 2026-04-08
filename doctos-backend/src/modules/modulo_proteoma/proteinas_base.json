@@ -1,0 +1,191 @@
+[
+    {
+        "id": "PROT_001",
+        "nombre": "Hemaglutinina (HA)",
+        "simbolo": "HA",
+        "patologia_relacionada": "Gripe",
+        "secuencia": "MKTIIALSYIFCLVFAADYKDDDDKGQSLLVPRGSHMKTIIALSYIFCLVFA",
+        "peso_molecular_da": 77000,
+        "punto_isoelectrico": 6.5
+    },
+    {
+        "id": "PROT_002",
+        "nombre": "Neuraminidasa (NA)",
+        "simbolo": "NA",
+        "patologia_relacionada": "Gripe",
+        "secuencia": "MNPNQKIITIGSICMVVGIISLILQIGNIISIWVSHSIQTGNQHQAEPCN",
+        "peso_molecular_da": 60000,
+        "punto_isoelectrico": 5.8
+    },
+    {
+        "id": "PROT_003",
+        "nombre": "CGRP (Péptido relacionado con el gen de la calcitonina)",
+        "simbolo": "CALCA",
+        "patologia_relacionada": "Migraña",
+        "secuencia": "ACDTATCVTHRLAGLLSRSGGVVKNNFVPTNVGSKAF",
+        "peso_molecular_da": 3789,
+        "punto_isoelectrico": 8.4
+    },
+    {
+        "id": "PROT_004",
+        "nombre": "Proteína Spike (S)",
+        "simbolo": "S_SARS2",
+        "patologia_relacionada": "COVID-19",
+        "secuencia": "MFVFLVLLPLVSSQCVNLTTRTQLPPAYTNSFTRGVYYPDKVFRSSVLHS",
+        "peso_molecular_da": 180000,
+        "punto_isoelectrico": 6.2
+    },
+    {
+        "id": "PROT_005",
+        "nombre": "Troponina I (Cadíaca)",
+        "simbolo": "TNNI3",
+        "patologia_relacionada": "Angina de pecho",
+        "secuencia": "MADGSSDAAREPRPAPAPIRRRSSNYRAYATEPHAKKKSKISASRKLQLKT",
+        "peso_molecular_da": 23900,
+        "punto_isoelectrico": 9.2
+    },
+    {
+        "id": "PROT_006",
+        "nombre": "VacA (Citotoxina vacuolizante)",
+        "simbolo": "VacA",
+        "patologia_relacionada": "Gastritis",
+        "secuencia": "MVKKLIILLLVIAAVSFSFAQAKTTTNPIIDPNMLID",
+        "peso_molecular_da": 88000,
+        "punto_isoelectrico": 5.1
+    },
+    {
+        "id": "PROT_007",
+        "nombre": "FimH (Adhesina de fimbrias tipo 1)",
+        "simbolo": "FimH",
+        "patologia_relacionada": "Infección urinaria",
+        "secuencia": "MKRVITLSLFAGLILLSNVLAAACKTANTTVHFTTGY",
+        "peso_molecular_da": 29000,
+        "punto_isoelectrico": 4.9
+    },
+    {
+        "id": "PROT_008",
+        "nombre": "Insulina",
+        "simbolo": "INS",
+        "patologia_relacionada": "Diabetes",
+        "secuencia": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFF",
+        "peso_molecular_da": 5808,
+        "punto_isoelectrico": 5.4
+    },
+    {
+        "id": "PROT_009",
+        "nombre": "Amiloide Beta (A-beta 42)",
+        "simbolo": "APP_AB42",
+        "patologia_relacionada": "Alzheimer",
+        "secuencia": "DAEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGLMVGGVVIA",
+        "peso_molecular_da": 4500,
+        "punto_isoelectrico": 5.3
+    },
+    {
+        "id": "PROT_010",
+        "nombre": "Proteína p53",
+        "simbolo": "TP53",
+        "patologia_relacionada": "Cáncer",
+        "secuencia": "MEEPQSDPSVEPPLSQETFSDLWKLLPENNVLSPLPSQAMDDLMLSPDDIE",
+        "peso_molecular_da": 43700,
+        "punto_isoelectrico": 6.3
+    },
+    {
+        "id": "PROT_011",
+        "nombre": "Colágeno Tipo I (Alfa-1)",
+        "simbolo": "COL1A1",
+        "patologia_relacionada": "Osteoporosis",
+        "secuencia": "MFSFVDLRLLLLLAATALLTHGQEEGQVEGQDEDIPPITCVQNGLRYHDRD",
+        "peso_molecular_da": 138000,
+        "punto_isoelectrico": 9.1
+    },
+    {
+        "id": "PROT_012",
+        "nombre": "Hemoglobina (Alfa-1)",
+        "simbolo": "HBA1",
+        "patologia_relacionada": "Anemia",
+        "secuencia": "MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSH",
+        "peso_molecular_da": 15000,
+        "punto_isoelectrico": 8.7
+    },
+    {
+        "id": "PROT_013",
+        "nombre": "Glutation Peroxidasa 1",
+        "simbolo": "GPX1",
+        "patologia_relacionada": "Estrés Oxidativo",
+        "secuencia": "MCAARLAAAAAAAQSVYAFSARPLAGGEPVSLGSLRGKVLLIENVASLUGT",
+        "peso_molecular_da": 22000,
+        "punto_isoelectrico": 6.1
+    },
+    {
+        "id": "PROT_014",
+        "nombre": "Receptor de Estrógeno (Alfa)",
+        "simbolo": "ESR1",
+        "patologia_relacionada": "Cáncer de mama",
+        "secuencia": "MTMTLHTKASGMALLHQIQGNELEPLNRPQLKIPLERPLGEVYLDSSKPAV",
+        "peso_molecular_da": 66000,
+        "punto_isoelectrico": 6.4
+    },
+    {
+        "id": "PROT_015",
+        "nombre": "Apolipoproteína E",
+        "simbolo": "APOE",
+        "patologia_relacionada": "Aterosclerosis",
+        "secuencia": "MKVLWAALLVTFLAGCQAKVEQAVETEPEPELRQQTEWQSGQRWELALGRF",
+        "peso_molecular_da": 34000,
+        "punto_isoelectrico": 5.5
+    },
+    {
+        "id": "PROT_016",
+        "nombre": "Tireoperoxidasa",
+        "simbolo": "TPO",
+        "patologia_relacionada": "Hipotiroidismo",
+        "secuencia": "MRALAVLSVTLVMACTEAFFPFISRGKELLWGKPEESRVSSVLEESKRLVD",
+        "peso_molecular_da": 103000,
+        "punto_isoelectrico": 8.2
+    },
+    {
+        "id": "PROT_017",
+        "nombre": "Leptina",
+        "simbolo": "LEP",
+        "patologia_relacionada": "Obesidad",
+        "secuencia": "MHWGTLCGFLWLWPYLFYVQAVPIQKVQDDTKTLIKTIVTRINDISHTQSV",
+        "peso_molecular_da": 16000,
+        "punto_isoelectrico": 5.8
+    },
+    {
+        "id": "PROT_018",
+        "nombre": "Glucagón",
+        "simbolo": "GCG",
+        "patologia_relacionada": "Hipoglucemia",
+        "secuencia": "MKSIYFVAGLFVMLVQGSWQRSLQDTEEKSRSFSASQADPLSDPDQMNEDK",
+        "peso_molecular_da": 3485,
+        "punto_isoelectrico": 6.8
+    },
+    {
+        "id": "PROT_019",
+        "nombre": "Fator VIII",
+        "simbolo": "F8",
+        "patologia_relacionada": "Hemofilia",
+        "secuencia": "MQIELSTCFFLCLLRFCFSATRRYYLGAVELSWDYMQSDLGELPVDARFPP",
+        "peso_molecular_da": 267000,
+        "punto_isoelectrico": 7.3
+    },
+    {
+        "id": "PROT_020",
+        "nombre": "Canal de Cloro CFTR",
+        "simbolo": "CFTR",
+        "patologia_relacionada": "Fibrosis Quística",
+        "secuencia": "MQRSPLEKASVVSKLFFSWTRPILRKGYRQRLELSDIYQIPSVDSADNLSE",
+        "peso_molecular_da": 168000,
+        "punto_isoelectrico": 8.9
+    },
+    {
+        "id": "PROT_021",
+        "nombre": "Péptido Distrofina",
+        "simbolo": "DMD",
+        "patologia_relacionada": "Duchenne",
+        "secuencia": "MLWWEEVEDCYEREDVQKKTFTKWVNAQFSKFGKQHIENLFSDLQDGRRLLDLLEGLTGQKLPKEKGSTRVHALNNVNKALRVLQNNNVDLVNIGSTDIVDGNHKLTLGLIWNIILHWQVKNVMKNIMAGLQQTNSEKILLSWVRQSTRNYPQVNVINFTTSWSDGLALNALIHS",
+        "peso_molecular_da": 427000,
+        "punto_isoelectrico": 5.5
+    }
+]
